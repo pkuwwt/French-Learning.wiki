@@ -1,5 +1,5 @@
 
-## [[法语介绍]]
+## [[语法介绍]]
 ## Pronunciation
 ## Conjugations
 ## Commands
